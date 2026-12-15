@@ -7,6 +7,7 @@ A machine learning classification project that predicts whether a loan applicati
 - Python
 - Pandas
 - Scikit-learn
+- Dataset Source : Kaggle
 
 ## Workflow
 - Data loading and exploration

@@ -7,7 +7,7 @@ A machine learning classification project that predicts whether a loan applicati
 - Python
 - Pandas
 - Scikit-learn
-- Dataset Source : Kaggle
+- Dataset Source : [Kaggle Loan Approval Dataset](https://www.kaggle.com/datasets/muhammadmusharraf444/loan-approval-dataset)
 
 ## Workflow
 - Data loading and exploration
